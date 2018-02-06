@@ -10,6 +10,6 @@ Create ten users:
 for i in $(seq -f "user%02g" 1 10); 
     do htpasswd -b /etc/svn/svn-auth $i $i; 
     echo -n >> /etc/svn/svn-acl.conf; 
-    echo "$i" >> /etc/svn/svn-acl.conf;
+    echo "$i = rw" >> /etc/svn/svn-acl.conf;
 done
 ```
